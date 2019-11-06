@@ -10,6 +10,6 @@ Mude o dono do arquivo para o usuario zabbix e coloque permissão de execução 
 Abra a interface Web do zabbix
 Va nas configurações > Hosts >  zabbix Server e clique em Itens e crie um novo item conforme imagem abaixo.
 
-![Itens Zabbix](https://imgur.com/a/fvxEO1Y)
+[https://imgur.com/a/fvxEO1Y](https://imgur.com/a/fvxEO1Y)
 
 Apos realizar esses passoas zabbix ja ira começar a monitorar os dias restantes para vencer seu certificado, depois so criar as triggers para envio de alertas para os admins
